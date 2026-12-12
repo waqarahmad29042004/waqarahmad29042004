@@ -91,15 +91,9 @@ A Machine Learning application that predicts diabetes risk based on patient heal
 
 **Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Joblib, Streamlit.
 
----
+🔗 [View Repository](https://github.com/waqarahmad29042004/diabetes_prediction)
 
-## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=waqarahmad29042004&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=waqarahmad29042004&layout=compact&theme=tokyonight)
-
----
 
 ## 🤝 Connect With Me
 
